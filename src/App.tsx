@@ -50,7 +50,7 @@ function Footer() {
         <p className="footer-quote">¡Leer es un derecho: leamos juntos!</p>
       </div>
       <div><p className="footer-label">Explora</p>{navItems.map(([l, p]) => <Link key={p} to={p}>{l}</Link>)}<Link to="/colabora">Colabora</Link></div>
-      <div><p className="footer-label">Conecta</p><p>Lima, Perú</p><p>Una biblioteca que crece con su comunidad.</p></div>
+      <div><p className="footer-label">Conecta</p><p>Los Perales Carabayllo - Lima, Perú</p><p>Una biblioteca que crece con su comunidad.</p></div>
     </div>
     <div className="container footer-bottom"><span>© {new Date().getFullYear()} Leer para crecer</span><span>Libros · Comunidad · Oportunidades</span></div>
   </footer>
