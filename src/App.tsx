@@ -21,6 +21,7 @@ function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
+        <link rel="icon" type="image/png" href="/gallery/favicon.png" />
         <Link to="/" className="brand" onClick={() => setOpen(false)} aria-label="Leer para crecer, inicio">
           <img src="/logo.png" alt="Leer para crecer" />
         </Link>
