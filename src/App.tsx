@@ -232,7 +232,9 @@ function DonateCard({ icon, title, text, button }: { icon: string; title: string
 function Stories() {
   const [posts, setPosts] = useState<Post[]>(localPosts)
   useEffect(() => { fetchPosts().then(data => { if (data.length) setPosts(data) }) }, [])
-  return <><PageHero eyebrow="Historias" title="Lo que pasa cuando una comunidad se encuentra con los libros." text="Un espacio para compartir noticias, aprendizajes, actividades y voces de quienes hacen crecer el proyecto." image="/gallery/67.webp" /><section className="section"><div className="container"><div className="stories-intro"><div><p className="eyebrow">Desde el celular</p><h2>Publicar una nueva historia será tan sencillo como enviar una foto.</h2></div><div><p>La web está preparada para conectarse con Sanity: desde su Studio podrán crear una historia, escribir el texto, subir una portada y publicar sin tocar GitHub ni Vercel.</p><span className="cms-badge">{sanityEnabled ? '● Sanity conectado' : '○ Sanity pendiente de conectar'}</span></div></div><div className="post-grid stories-grid">{posts.map(p => <PostCard post={p} key={p._id} />)}</div></div></section></>
+  return <><PageHero eyebrow="Historias" title="Lo que pasa cuando una comunidad se encuentra con los libros." text="Un espacio para compartir noticias, aprendizajes, actividades y voces de quienes hacen crecer el proyecto." image="/gallery/67.webp" /><section className="section"><div className="container"><div className="stories-intro"><div><p className="eyebrow">Desde el celular</p><h2>Publicar una nueva historia será tan sencillo como enviar una foto.</h2></div>
+    {/* <div><p>La web está preparada para conectarse con Sanity: desde su Studio podrán crear una historia, escribir el texto, subir una portada y publicar sin tocar GitHub ni Vercel.</p><span className="cms-badge">{sanityEnabled ? '● Sanity conectado' : '○ Sanity pendiente de conectar'}</span></div> */}
+  </div><div className="post-grid stories-grid">{posts.map(p => <PostCard post={p} key={p._id} />)}</div></div></section></>
 }
 
 function StoryDetail() {
